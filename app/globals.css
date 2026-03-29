@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Neu-Brutalism Design Tokens */
+:root {
+  --border: 4px solid #000;
+  --shadow: 6px 6px 0 #000;
+  --shadow-sm: 4px 4px 0 #000;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Hard shadow utility classes */
+.shadow-brutal {
+  box-shadow: 6px 6px 0 #000;
+}
+.shadow-brutal-sm {
+  box-shadow: 4px 4px 0 #000;
+}
+.shadow-brutal-hover:hover {
+  box-shadow: 2px 2px 0 #000;
+  transform: translate(4px, 4px);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fef9c3;
+  border-left: 2px solid #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #000;
+}
